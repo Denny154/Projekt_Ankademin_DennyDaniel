@@ -3,17 +3,19 @@ const lightColorBtn = document.getElementById("light-color-btn");
 const darkColorBtn = document.getElementById("dark-color-btn");
 const startBtn = document.getElementById("start-btn");
 const quizBox = document.getElementById("quiz-box");
-
+const quizContainer = document.querySelector(".quiz-container");
 
 //tema-button
 lightColorBtn.addEventListener("click", function() {
     document.body.style.backgroundColor = "peachpuff";
     document.body.style.color = "black";
+    quizContainer.style.backgroundColor = "white";
 });
 
 darkColorBtn.addEventListener("click", function() {
     document.body.style.backgroundColor = "navy";
     document.body.style.color = "white";
+    quizContainer.style.backgroundColor = "#1f1f3d";
 });
 
 
