@@ -110,6 +110,12 @@ function showQuestion() {
 
     let question = questions[currentQuestion];
 
+    if (currentQuestion === questions.length - 1) {
+        nextButton.textContent = "Se resultat";
+    } else {
+        nextButton.textContent = "Nästa fråga";
+    }
+
     questionElement.textContent = question.question;
 
     answersElement.innerHTML = "";
